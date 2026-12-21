@@ -1,0 +1,88 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Video Grid */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 20px;
+    row-gap: 35px;
+    margin-top: 80px;
+    padding-left: 65px;
+}
+
+/* Video Container */
+.container {
+    width: 100%;
+}
+
+/* Thumbnail Image */
+.card {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Video Details */
+.poth {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+/* Channel Icon */
+.icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Video Title */
+.far {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Channel Name */
+.for {
+    font-size: 13px;
+    color: gray;
+    margin-bottom: 5px;
+}
+
+/* Views and Date */
+.nope {
+    font-size: 13px;
+    color: gray;
+}
+
+/* Tablet */
+@media (max-width: 700px) {
+    .video-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .search-bar input {
+        width: 80%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 450px) {
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+}

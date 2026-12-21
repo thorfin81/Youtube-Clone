@@ -1,0 +1,21 @@
+.side-bar{
+    position:fixed;
+    width: 70px;
+    height: 800px;
+    padding-top: 50px;
+}
+.op{
+    margin-top: 25px;
+   height: 50px;
+     margin-left: 20px ;
+     margin-right: 20px ;
+    
+}
+.az{
+   margin-top: 25px;
+     height: 50px;
+     margin-left: 20px ;
+     margin-right: 20px ;
+    
+}
+.rt{}
